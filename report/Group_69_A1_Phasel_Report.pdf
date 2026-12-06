@@ -1,0 +1,66 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2104 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+15 TL
+(Group 69 - Railway Heritage Rolling-Stock Restoration Coordinator \(Phase I\)) Tj
+T* (Course: S1-26_AIMLCZG521 \(Conversational AI\) | Stack: Python, FastAPI, SQLite) Tj
+T* () Tj
+T* (1. Problem Statement & Scope) Tj
+T* (Heritage rolling-stock restoration spans physical stages, historical records, and) Tj
+T* (inspection checks. Premature stage completion risks safety and archival fidelity.) Tj
+T* (Phase I enforces deterministic SQLite gatekeeping with synthetic data only.) Tj
+T* (Phase II defers archival RAG, component genealogy, progress analytics, and) Tj
+T* (formal approval workflows.) Tj
+T* () Tj
+T* (2. Core Use Cases \(UC-01 to UC-05\)) Tj
+T* (- UC-01 Status Lookup: Query component stages, historical records, and checks.) Tj
+T* (- UC-02 Blocked Completion: Block completion when required records/checks are missing.) Tj
+T* (- UC-03 Valid Completion: Mark stage completed when prerequisites are satisfied.) Tj
+T* (- UC-04 Multi-Turn Context: Retain active component/stage across session turns.) Tj
+T* (- UC-05 Clarification: Ask for component ID on ambiguous completion requests.) Tj
+T* () Tj
+T* (3. Architecture & Deterministic Gatekeeper) Tj
+T* (- src/db.py: SQLite tables, synthetic seed data, sessions, and audit logs.) Tj
+T* (- src/restoration_service.py: Gatekeeper blocking incomplete prerequisites and) Tj
+T* (  reporting explicit states \(SUCCESS, SIMULATED, FAILED, PENDING_APPROVAL\).) Tj
+T* (- src/dialogue_manager.py: Slot tracking, clarification prompts, and routing.) Tj
+T* (- src/api.py: FastAPI endpoints \(/health, /chat, /components/{id}, /audit-logs\).) Tj
+T* () Tj
+T* (4. Verification, Trade-Offs & Ownership) Tj
+T* (- Automated tests: pytest -v passed 7/7 tests \(log saved in evidence/test_logs/\).) Tj
+T* (- Trade-offs: SQLite + deterministic rules ensure reliable Phase I gating) Tj
+T* (  without external dependencies or unverified LLM completion claims.) Tj
+T* (- Ownership: 4-member Group 69 split across docs/architecture, DB/gatekeeper,) Tj
+T* (  dialogue/API/tests, and report/README/Stream walkthrough \(STREAM_LINK.txt\).) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2467
+%%EOF

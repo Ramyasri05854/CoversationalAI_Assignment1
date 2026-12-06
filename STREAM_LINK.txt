@@ -1,0 +1,3 @@
+# Group 69 — Microsoft Stream Walkthrough Link (12-20 minutes)
+# Replace the placeholder below with the final Stream URL before submission:
+STREAM_URL=PASTE_MICROSOFT_STREAM_LINK_HERE

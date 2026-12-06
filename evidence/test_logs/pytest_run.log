@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/drive/MyDrive/ConversationalAI_Assignment1
+plugins: platformdirs-4.14.8, anyio-4.16.0, typeguard-4.6.1, langsmith-0.16.1
+collecting ... collected 7 items
+
+tests/test_restoration.py::test_blocked_stage_completion_when_prerequisites_missing PASSED [ 14%]
+tests/test_restoration.py::test_valid_stage_completion_after_prerequisites_met PASSED [ 28%]
+tests/test_restoration.py::test_multi_turn_context_without_repeating_component_id PASSED [ 42%]
+tests/test_restoration.py::test_ambiguous_input_asks_clarification PASSED [ 57%]
+tests/test_restoration.py::test_unknown_component_and_simulated_action_states PASSED [ 71%]
+tests/test_restoration.py::test_logging_missing_record_and_check_enables_completion PASSED [ 85%]
+tests/test_restoration.py::test_fastapi_health_and_chat_endpoints PASSED [100%]
+
+============================== 7 passed in 1.33s ===============================

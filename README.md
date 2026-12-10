@@ -29,4 +29,4 @@ Health check: `curl -s http://127.0.0.1:8000/health`
 
 ## Team Ownership & Submission Artifacts
 - Ownership details: `CONTRIBUTIONS.md` and `report/Group_69_A1_PhaseI_Report.pdf`.
-- Walkthrough recording link (12–20 minutes): `STREAM_LINK.txt`.
+- Walkthrough recording link: `STREAM_LINK.txt`.
